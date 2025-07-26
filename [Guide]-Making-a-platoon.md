@@ -39,7 +39,8 @@ Examples of some vendors to create
   <li>etc</li>
 </ol>
 
-        <html>
+ <html>
+   <head>
 - type: entity
   parent: ColMarTechBase
   id: AU14USCMclothingequipmentvendor
