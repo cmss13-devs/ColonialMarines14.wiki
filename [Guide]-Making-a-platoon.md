@@ -40,5 +40,5 @@ Examples of some vendors to create
 </ol>
 
 
-[link text] (Resources/Prototypes/_AU14/marinevendors.yml, Vendor Example)
+[link text] (/Resources/Prototypes/_AU14/marinevendors.yml, "Vendor Example")
 
