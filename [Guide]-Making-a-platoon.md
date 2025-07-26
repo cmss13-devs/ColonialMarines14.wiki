@@ -39,9 +39,10 @@ Examples of some vendors to create
   <li>etc</li>
 </ol>
 
- <html>
-   <head>
-- type: entity
+
+***
+
+    - type: entity
   parent: ColMarTechBase
   id: AU14USCMclothingequipmentvendor
   name: USCM apparel vendor
@@ -287,6 +288,7 @@ Examples of some vendors to create
         amount: 20
       - id: RMCHelmetGarbGasmaskDesert
         amount: 20
+             
           </head>
 
 
