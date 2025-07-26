@@ -40,7 +40,8 @@ Examples of some vendors to create
 </ol>
 
 
-[[/Resources/Prototypes/_AU14/marinevendors.yml]]
 
+
+[I'm a relative reference to a repository file](Resources/Prototypes/_AU14/marinevendors.ym)
 
 
