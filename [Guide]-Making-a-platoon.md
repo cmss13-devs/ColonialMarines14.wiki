@@ -42,6 +42,6 @@ Examples of some vendors to create
 
 
 
-[I'm a relative reference to a repository file](Resources/Prototypes/_AU14/marinevendors.ym)
+[Vendor Example](/Resources/Prototypes/_AU14/marinevendors.ym)
 
 
