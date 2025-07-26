@@ -11,7 +11,7 @@ Each platoon should have:
   <li>Some map(s) in mind you think would fare well with your platoon</li>
 </ol>
 
-**Step two: Playercount and ranks*
+**Step two: Playercount and ranks**
 You should have an idea in mind of how many players, and which modes and maps you want your platoon to support.
 Certain platoons make more sense in different situations:
 Example: Weyland Yutani spec ops do not make sense in insurgency but are a perfect fit for almost any Force on Force configuration.
