@@ -59,7 +59,7 @@ Examples of some vendors to create
 **Step Four: Making your Req List**
 If you want your platoon to work on high population gamemodes and maps you need to make an ASRS list that works with the existing budget balance.
 
-[Req Example](/Resources/Prototypes/_RMC14/Catalog/Cargo/requisitions_catalog.yml)
+[Req Example](https://github.com/AU-14/AU-14/master/Resources/Prototypes/_RMC14/Catalog/Cargo/requisitions_catalog.yml)
 
 You can determine how reliant you want your platoon on vendors/budget based on your plans for how you want the platoon used and what modes you want it in.
 
