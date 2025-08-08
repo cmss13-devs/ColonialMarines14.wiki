@@ -1,6 +1,6 @@
 This tutorial assumes you have a functioning development environment and understand the basics of YML.
 
-**Step one: Planning your platoon**
+**Step one: Planning your platoons lore**
 
 Each platoon should have:
 <ol>
@@ -8,12 +8,13 @@ Each platoon should have:
   <li>A nation, company, paramilitary group or an existing, or lore-friendly entity it represents</li>
   <li>A designated ship (Civilian/Merc, UA, TWE, Corporate)</li>
   <li>A gameplay focus that makes it different from existing platoons</li>
+  <li>Some modes(s) in mind you think would fare well with your platoon</li>
   <li>Some map(s) in mind you think would fare well with your platoon</li>
 </ol>
 
 
 
-**Step two: Playercount and ranks**
+**Step two: Planning WHERE to put your platoon**
 You should have an idea in mind of how many players, and which modes and maps you want your platoon to support.
 Certain platoons make more sense in different situations:
 Example: Weyland Yutani spec ops do not make sense in insurgency but are a perfect fit for almost any Force on Force configuration.
@@ -53,7 +54,7 @@ Examples of some vendors to create
 
 
 
-[Vendor Example](/Resources/Prototypes/_AU14/marinevendors.yml)
+[Vendor Example](Resources/Prototypes/_AU14/marinevendors.yml)
 
 **Step Four: Making your Req List**
 If you want your platoon to work on high population gamemodes and maps you need to make an ASRS list that works with the existing budget balance.
@@ -62,5 +63,5 @@ If you want your platoon to work on high population gamemodes and maps you need 
 
 You can determine how reliant you want your platoon on vendors/budget based on your plans for how you want the platoon used and what modes you want it in.
 
-The more ubiquitous you want it to be, the more you have to think about balancing.
+The more ubiquitous you want it to be, the more you have to think about balancing that dichotomy.
 
