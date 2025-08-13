@@ -27,7 +27,7 @@ By default, the platoon system supports as many and as little of the default Opf
 
 The jobClassOverride field allows you to let a player spawn as a role not available in the latejoin/character menu when spawning.
 
-For exmaple:
+For example:
  jobClassOverride:
     SquadRifleman: UPRifleman
 Would spawn any rifleman on that platoon as a UPP Rifleman.
@@ -76,7 +76,7 @@ The more ubiquitous you want it to be, the more you have to think about balancin
 Platoons are by default designated in Resources\Prototypes\_AU14\gamemode\platoons.yml but any YML file will work.
 
 Platoon example:
-
+```
 - type: platoon
   id: USCM
   name: USCM Platoon
@@ -99,7 +99,7 @@ Platoon example:
   jobClassOverride:
     SquadRifleman: RMCSPPRifleman
     SquadAutomaticRifleman: RMCSPPRifleman
-
+```
 
 
 **Step 6: Adding to planets**
