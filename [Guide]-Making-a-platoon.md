@@ -4,7 +4,7 @@ This tutorial assumes you have a functioning development environment and underst
 
 Each platoon should have:
 <ol>
-  <li>A name and description/li>
+  <li>A name and description </li>
   <li>A nation, company, paramilitary group or an existing, or lore-friendly entity it represents</li>
   <li>A designated ship (Civilian/Merc, UA, TWE, Corporate)</li>
   <li>A gameplay focus that makes it different from existing platoons</li>
@@ -72,3 +72,49 @@ You can determine how reliant you want your platoon on vendors/budget based on y
 
 The more ubiquitous you want it to be, the more you have to think about balancing that dichotomy.
 
+**Step Five: Typing it out**
+Platoons are by default designated in Resources\Prototypes\_AU14\gamemode\platoons.yml but any YML file will work.
+
+Platoon example:
+
+- type: platoon
+  id: USCM
+  name: USCM Platoon
+  VendorToMarker:
+    Rifleman: AU14USCMequipmentvendor
+    Clothing: AU14USCMclothingequipmentvendor
+    Weapons: AU14USCMWeaponsVendor
+    SWeapons: AU14USCMSpecialWeaponsVendor
+    Corpsman: AU14USCMcorpsmanvendor
+    Arifleman: AU14USCMSGequipmentvendor
+    Dcc: AU14USCMaircrewvendor
+    OperationsOfficer: AU14USCMcommandequipmentvendor
+    Rto: AU14RTOVendor
+    SectionSergeant: AU14USCMsectionleaderequipmentvendor
+    Pilot: AU14AircrewWeaponsVendor
+    ExtraVendor1: VMarkerOpforDeco5
+    Deco1: VMarkerOpforDeco5
+  possibleships:
+      - Riptide
+  jobClassOverride:
+    SquadRifleman: RMCSPPRifleman
+    SquadAutomaticRifleman: RMCSPPRifleman
+
+
+
+**Step 6: Adding to planets**
+
+To add your platoon to a planet simply add the YML ID to any planet at Resources\Prototypes\_AU14\Maps\planets.yml
+PlatoonGovfor, Or PlatoonOpfor field.
+
+Example: 
+
+    platoonsOpfor:
+    - UPP
+    - WEYU
+    - LACN
+    platoonsGovfor:
+    - LACN
+    - USCM
+
+Currently, the only mode supporting Opfor is Force on Force.
