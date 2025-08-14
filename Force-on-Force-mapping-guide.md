@@ -9,7 +9,7 @@ Remember, when a planetside base enters siege mode enemies have to capture their
 
 Make bases and landing zones defendable based on the needs of your map1 
 
-**Step two: Mapping objectives:
+**Step two: Mapping objectives:**
 
 Force on force uses the objective system utilized in distress signal/insurgency (guide soon). FoF objectives are generally capture based, although mixing  in fetch, hack and capture objectives can be a good choice, especially on maps designed for higher player counts.
 
