@@ -9,14 +9,49 @@ Ping Evergreen or orion to get permission to join the mapping server.
 
 To get started on your map you can either load an existing map you think would be a good base OR create a new one:
 
-enter the console and type: 
+enter with the tilda key (`) the console and type: 
 
 ```loadmap [any new grid] [mappath]```
 
 ```mapping [any new grid]``` 
+
 
 Example:
 
 ```loadmap 60 Maps/_AU14/Garrison.yml```
 
 ```mapping 69```
+
+
+**Step three: Learning your tools**
+Every thing placed is either:
+ A tile (the floor)
+ Or an entity (EVERYTHING else)
+
+you can access the tile editor with f6 and the entity editor with f6.
+
+Place a few tiles/entities to get a grip of the tools.
+<img width="1230" height="740" alt="image" src="https://github.com/user-attachments/assets/f5ed2c47-a54a-443c-9444-f9a568b5a12b" />
+
+
+
+**Step four: Mapping for your mode**
+
+In theory, a map of yours can support every mode or as little as one. However, some modes are easier to adapt a map for together.
+
+Colony map guide (Insurgency and colony fall) guide:
+
+Encounter map guide (Prometheus, force on force):
+
+Jailbreak map guide:
+
+Read through the guide for your specific gamemode and then return here.
+If you have some other combination for modes you think would work for your map that's fine too.
+
+By default, gamemode specific structures (Bases, research posts) are segregated using the barrier wall remove entites.
+
+<img width="410" height="468" alt="image" src="https://github.com/user-attachments/assets/d27bd82a-6fdf-4a6c-913b-489a508482a3" />
+
+If a certain preset is picked any barriers/rock walls are remove, otherwise they will stay present.
+
+
