@@ -24,9 +24,8 @@ Example:
 
 
 **Step three: Learning your tools**
-Every thing placed is either:
- A tile (the floor)
- Or an entity (EVERYTHING else)
+
+Every thing placed is either: A tile (the floor), or an entity (EVERYTHING else)
 
 you can access the tile editor with f6 and the entity editor with f6.
 
