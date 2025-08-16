@@ -23,7 +23,7 @@ Unless you're planning something unorthodox like your entire ship being a dropsh
 
 
 
-**Step two: Placing Vmarkers*
+**Step two: Placing Vmarkers**
 
 Unlike Vmarkers placed  planetside, any platoon markers on a ship can be used for either faction so:
 
