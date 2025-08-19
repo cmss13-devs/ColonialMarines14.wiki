@@ -15,7 +15,8 @@ To begin, just make a blank marker entity and ObjectiveMaster component.
   - type: Sprite
     state: red
   - type: ObjectiveMaster
-    mode: ForceonForce```
+    mode: ForceonForce
+```
 
 First up, designate your mode variable, this determines which MODE your objective master will be used in. If a map has more than one objective master with different modes it will choose the applicable ones. if it has none, it will default to normal values.
 
