@@ -80,7 +80,7 @@ Hack:
 
 Capture Point/Capture and hold:
 
-Fetch:
+Fetch: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Fetch-objective-creation
 
 Arrest:
 
