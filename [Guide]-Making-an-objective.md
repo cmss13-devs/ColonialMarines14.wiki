@@ -50,3 +50,23 @@ So, if I wanted to configure an objective master for my map, for force on force 
 ```
 
 After that, all I would need to do is place it somewhere on map. (Top left is standard, best to put it there) ship maps/shuttles should NEVER have any objectives placed on them.
+
+
+**Step Two: Making your Objective Component (generic)**
+
+Every objective marker has at a minimum:
+A generic objective component and then one specific to the objective type (fetch, capture, kill etc)
+
+Make a marker entity like before  add an AuObjectiveComponent, there are lots of different fields, I will explain them all below:
+```
+Maxplayers: If the server playercount is above this value, the objective can not be rolled
+ApplicableModes: Which modes the objective can be rolled in
+disallowedThreats: if a threat from this list is selected, the objective will not be rolld
+possiblefactions: Which faction this objective can roll for (Govfor, opfor, clf, scientist)
+repeating: If true, this objective will spawn again after completion.
+objectivelevel: 1 minor objective, 2 major objective, 3 win objective
+timer: if the objective is not completed by the end of this timer (from roundstart) it is marked as failed
+final: if its a win objective
+custompoints: if you want the completion of your objective to provide more or less the standard amount of winpoints for its level. 
+ObjectiveDescription: What your objective is shown as in the objective console
+```
