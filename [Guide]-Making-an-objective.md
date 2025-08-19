@@ -70,3 +70,20 @@ final: if its a win objective
 custompoints: if you want the completion of your objective to provide more or less the standard amount of winpoints for its level. 
 ObjectiveDescription: What your objective is shown as in the objective console
 ```
+
+
+**Step Two: Making your Objective Component (Specific)**
+Each objective also has a component specific to its type, follow the guide for your specific objective and then come back to this one.
+
+
+Hack:
+
+Capture Point/Capture and hold:
+
+Fetch:
+
+Arrest:
+
+Kill:
+
+Evacuate: 
