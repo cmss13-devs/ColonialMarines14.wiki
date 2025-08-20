@@ -76,3 +76,5 @@ Place it all down, and if setup correctly your objective will be configured for 
 **Notes**
 
 If your fetch objective is faction neutral then it will be a race for whoever can collect the item(s) first
+
+If the UseAnyEntity field is set to true, then any entities on the map matching the entitytospawnid will be be submittable. Good if you expect the item to enter the round through other means (ie a mineable ore or something)
