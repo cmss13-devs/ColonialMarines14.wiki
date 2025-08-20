@@ -72,3 +72,7 @@ You have at least one generic fetch spawn marker
 An objective entity with your generic objective component AND your fetchobjective component. |
 
 Place it all down, and if setup correctly your objective will be configured for your mode(s)
+
+**Notes**
+
+If your fetch objective is faction neutral then it will be a race for whoever can collect the item(s) first
