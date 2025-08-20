@@ -69,6 +69,7 @@ timer: if the objective is not completed by the end of this timer (from roundsta
 final: if its a win objective
 custompoints: if you want the completion of your objective to provide more or less the standard amount of winpoints for its level. 
 ObjectiveDescription: What your objective is shown as in the objective console
+factioneutral: if true, then if this objective is rolled all factions will receive it.
 ```
 
 
