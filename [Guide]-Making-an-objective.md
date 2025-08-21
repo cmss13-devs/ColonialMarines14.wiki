@@ -72,6 +72,7 @@ factioneutral: if true, then if this objective is rolled all factions will recei
 maxrepeating: the max amount of times this a repeating objective can be completed
 roundEndMessage: the win message to be displayed if this is a win objective
 blacklistedplatoons: Platoons in this list can not receive this objective
+alwaysroll: this objective will always be selected if the platoon is not blacklisted and the mode is correct
 ```
 
 
