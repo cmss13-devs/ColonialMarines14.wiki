@@ -40,9 +40,11 @@ In theory, a map of yours can support every mode or as little as one. However, s
 
 Colony map guide (Insurgency and colony fall) guide: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Making-a-colony
 
-Force on force mapping guide:
+Force on force mapping guide: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Mapping-a-ship
 
 Jailbreak map guide:
+
+Ship mapping guide:
 
 Read through the guide for your specific gamemode and then return here.
 If you have some other combination for modes you think would work for your map that's fine too.
