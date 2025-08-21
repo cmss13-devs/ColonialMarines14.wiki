@@ -14,6 +14,10 @@ amounttofetch: The amount of items that need to be fetched to complete the objec
 amountospawn: the amount of fetch entities that will be spawned (iterating over each marker entity and/or generic.
 
 customereturnpointid: Set this if you want your marker to be returned to a specific place.
+
+UseAnyEntity: If true, any entity matching the entitytospawnid can be submitted
+
+Spawnother: Will spawn the entitytospawn, but not let it be fetchable, a good use case is if you want to say harvest patches from spawned corpses.
 ```
 
 **Step two: Making your spawn markers**
@@ -77,4 +81,3 @@ Place it all down, and if setup correctly your objective will be configured for 
 
 If your fetch objective is faction neutral then it will be a race for whoever can collect the item(s) first
 
-If the UseAnyEntity field is set to true, then any entities on the map matching the entitytospawnid will be be submittable. Good if you expect the item to enter the round through other means (ie a mineable ore or something)
