@@ -100,7 +100,9 @@ Platoon example:
     SquadRifleman: RMCSPPRifleman
     SquadAutomaticRifleman: RMCSPPRifleman
 ```
+A job class override will combine the gear, IDs and factions into  a new job.
 
+Class overrides can contain essentially everything but a headset.
 
 **Step 6: Adding to planets**
 
@@ -118,3 +120,17 @@ Example:
     - USCM
 
 Currently, the only mode supporting Opfor is Force on Force.
+
+
+**Other platoon fields**
+
+```
+Language (currently unused)
+
+PlatoonFlag (a flag sprite state for capture objectives (not yet implemented)
+
+PossibleFighters (unused, don't add will update guide)
+
+PossibleDropships (same as above)
+
+```
