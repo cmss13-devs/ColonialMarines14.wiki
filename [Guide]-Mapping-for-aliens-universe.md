@@ -38,9 +38,9 @@ Place a few tiles/entities to get a grip of the tools.
 
 In theory, a map of yours can support every mode or as little as one. However, some modes are easier to adapt a map for together.
 
-Colony map guide (Insurgency and colony fall) guide:
+Colony map guide (Insurgency and colony fall) guide: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Making-a-colony
 
-Encounter map guide (Prometheus, force on force):
+Force on force mapping guide:
 
 Jailbreak map guide:
 
