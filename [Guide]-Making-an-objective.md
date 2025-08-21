@@ -66,10 +66,12 @@ possiblefactions: Which faction this objective can roll for (Govfor, opfor, clf,
 repeating: If true, this objective will spawn again after completion.
 objectivelevel: 1 minor objective, 2 major objective, 3 win objective
 timer: if the objective is not completed by the end of this timer (from roundstart) it is marked as failed
-final: if its a win objective
 custompoints: if you want the completion of your objective to provide more or less the standard amount of winpoints for its level. 
 ObjectiveDescription: What your objective is shown as in the objective console
 factioneutral: if true, then if this objective is rolled all factions will receive it.
+maxrepeating: the max amount of times this a repeating objective can be completed
+roundEndMessage: the win message to be displayed if this is a win objective
+
 ```
 
 
