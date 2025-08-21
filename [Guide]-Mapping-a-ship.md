@@ -4,15 +4,16 @@ To ensure your ship has the correct components and setup, you're best off loadin
 
 
 **Step One: What your ship needs**
-
 Every ship map needs at a minimum: 
-
+```
 -One dropship and hangar (unless the whole ship is a dropship)
 
 -A command room and overwatch + objectives console 
 
 -Vendor room/armory
 
+- a latejoin spawnpoint
+```
 Unless you're planning something unorthodox like your entire ship being a dropship or leaving out rooms unintentionally your ship should also have:
 
 -Medbay
