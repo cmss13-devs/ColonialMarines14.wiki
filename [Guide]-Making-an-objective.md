@@ -87,6 +87,6 @@ Fetch: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Fetch-objective-creation
 
 Arrest:
 
-Kill:
+Kill: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Making-a-kill-Objective
 
 Evacuate: 
