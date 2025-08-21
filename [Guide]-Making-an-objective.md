@@ -71,7 +71,7 @@ ObjectiveDescription: What your objective is shown as in the objective console
 factioneutral: if true, then if this objective is rolled all factions will receive it.
 maxrepeating: the max amount of times this a repeating objective can be completed
 roundEndMessage: the win message to be displayed if this is a win objective
-
+blacklistedplatoons: Platoons in this list can not receive this objective
 ```
 
 
