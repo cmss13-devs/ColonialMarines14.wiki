@@ -91,3 +91,5 @@ Arrest:
 Kill: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Making-a-kill-Objective
 
 Evacuate: 
+
+Destroy:
