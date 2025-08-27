@@ -5,7 +5,7 @@ For capture objectives the following fields will be ignored:
 ```
 factionneutral
 repeating
-``
+```
 any faction the objective is configured for can participate in a capture objective
 
 
