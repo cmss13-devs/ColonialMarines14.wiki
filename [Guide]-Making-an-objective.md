@@ -82,7 +82,7 @@ Each objective also has a component specific to its type, follow the guide for y
 
 Hack:
 
-Capture Point/Capture and hold:
+Capture Point/Capture and hold: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Making-a-capture-objective
 
 Fetch: https://github.com/AU-14/AU-14/wiki/%5BGuide%5D-Fetch-objective-creation
 
