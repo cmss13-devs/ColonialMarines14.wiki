@@ -13,4 +13,9 @@ fields will be ignored.
 ``
 Flaghealth: how much melee the damage the flag can take before being lowered
 hoisttime: How much time it takes to raise the flag
-
+airfield: set this to an LZ name to set the faction controller to whoever controls this point
+comms: (not yet implemented)
+onceonly: if true, this objective will complete immediately upon capture
+maxholdtimes: How many times this objective can give points before 3
+pointincrementtime: time between points given (ie if maxholdtimes is 2 and pointincrementtime is 180 you would receive x points, every 3 minutes a maximum of 2 times
+```
