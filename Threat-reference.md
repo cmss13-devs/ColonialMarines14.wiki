@@ -1,4 +1,4 @@
-``
+```
 blacklistedPlatoons: Platoons this threat can NOT roll with
 
 WhitelistedPlatoons: Platoons this threat CAN roll with
@@ -27,4 +27,4 @@ maxthirdParties: max amount of third parties this threat can spawn
 
 thirdpartyinterval: Custom interval for third party spawning (seconds)
 
-hiveevolution: if the hive will display evolution messages (for xeno style threats)
+hiveevolution: if the hive will display evolution messages (for xeno style threats)``
