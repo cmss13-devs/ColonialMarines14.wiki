@@ -1,30 +1,52 @@
-```
-blacklistedPlatoons: Platoons this threat can NOT roll with
+ID (string, required)
+Unique prototype identifier for this threat. Set via IdDataField.
 
-WhitelistedPlatoons: Platoons this threat CAN roll with
+blacklistedPlatoons (List<string>, optional)
+List of platoon identifiers that are excluded from encountering this threat. Defaults to empty list.
 
-threatweight: Adjusts the chance of this threat rolling
+WhitelistedPlatoons (List<string>, optional)
+List of platoon identifiers that are exclusively allowed to encounter this threat. Defaults to empty list.
 
-roundstartspawns: Designate the party spawn here
+threatweight (int, optional)
+Relative weight used when randomly selecting threats. Higher values increase selection chance. Defaults to 1.
 
-threatratio: Ratio of players to spawn as threat
+winconditions (List<string>, optional)
+List of game rule prototype IDs to add as win conditions for this threat (e.g. "KillAllGovforRule", "ThreatSurviveRule"). Defaults to empty list. Also useful for adding misc gamerules.
 
-thirdpartyratio: Ratio of players to spawn as third party
+roundstartspawns (ProtoId<PartySpawnPrototype>, optional)
+Prototype ID of the PartySpawnPrototype used to spawn the threat's entities at round start.
 
-blacklistedgamemodes: gamemodes this threat can not roll with
+threatratio (float, optional)
+Fraction of the player population allocated to the threat faction at round start. Defaults to 0.25.  (deprecated)
 
-whitelistedgamemodes: gamemodes this threat can roll with
+thirdpartyratio (float, optional)
+Fraction of the player population allocated to a third-party faction at round start. Defaults to 0.15. (deprecated)
 
-maxplayers: max amount of players this threat can roll with
+blacklistedgamemodes (List<string>, optional)
+List of game mode IDs that this threat cannot appear in. Defaults to empty list.
 
-minplayers: min amount of players this threat can roll with 
+whitelistedgamemodes (List<string>, optional)
+List of game mode IDs that this threat is exclusively allowed to appear in. If empty, no whitelist restriction is applied. Defaults to empty list.
 
-objectivewhitelist: The objectives this threat can select
+maxplayers (int, optional)
+Maximum player count for this threat to be eligible for selection. Defaults to 100.
 
-winmessage: Custom win message if this threat wins
+minplayers (int, optional)
+Minimum player count required for this threat to be eligible for selection. Defaults to 0.
+objectivewhitelist (List<string>, optional)
+List of objective IDs that are exclusively allowed to roll alongside this threat. If empty, no restriction is applied. Defaults to empty list.
 
-maxthirdParties: max amount of third parties this threat can spawn
+winmessage (string?, optional)
+Custom message displayed at round end if this threat's faction wins. Defaults to null.
 
-thirdpartyinterval: Custom interval for third party spawning (seconds)
+maxthirdParties (int, optional)
+Maximum number of third-party faction members allowed during this threat. Defaults to 7.
 
-hiveevolution: if the hive will display evolution messages (for xeno style threats)``
+thirdpartyinterval (int, optional)
+Time interval in seconds between third-party reinforcement spawns. Defaults to 2900.
+
+hiveevolution (bool, optional)
+If true, enables hive evolution messaging for xeno-type threats. Defaults to false.
+
+loreprimer
+loreprimer put on the planet
