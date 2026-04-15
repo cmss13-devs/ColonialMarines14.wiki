@@ -17,8 +17,9 @@
 - at least 10 Parachute spawn markers
 - At least one comms tower
 - Budget Console
-- All department consoles except corporate and department heads
-
+- All department consoles except corporate 
+- Admin console
+- colony comms console
 
 Advised:
 
